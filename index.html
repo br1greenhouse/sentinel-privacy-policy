@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sentinel – Privacy Policy</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Exo+2:wght@300;400;600;700&display=swap');
+
+  :root {
+    --bg: #080e08;
+    --bg2: #0d150d;
+    --green: #00ff41;
+    --green-dim: #1a4a1a;
+    --red: #cc2200;
+    --text: #c8d8c8;
+    --text-dim: #6a8a6a;
+    --border: #1f3f1f;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Exo 2', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* Radar background */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background:
+      radial-gradient(circle at 50% 50%, transparent 20%, rgba(0,255,65,0.03) 40%, transparent 60%),
+      repeating-linear-gradient(0deg, transparent, transparent 39px, var(--green-dim) 39px, var(--green-dim) 40px),
+      repeating-linear-gradient(90deg, transparent, transparent 39px, var(--green-dim) 39px, var(--green-dim) 40px);
+    opacity: 0.4;
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  .wrapper {
+    position: relative;
+    z-index: 1;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 48px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo {
+    width: 52px;
+    height: 52px;
+    border-radius: 12px;
+    background: radial-gradient(circle, #1a3a1a, #080e08);
+    border: 1px solid var(--green-dim);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 22px;
+    color: var(--green);
+    flex-shrink: 0;
+  }
+
+  header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 0.05em;
+  }
+
+  header h1 span {
+    color: var(--green);
+  }
+
+  header p {
+    font-size: 13px;
+    color: var(--text-dim);
+    font-family: 'Share Tech Mono', monospace;
+  }
+
+  /* Language selector */
+  .lang-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+
+  .lang-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text-dim);
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+    letter-spacing: 0.05em;
+  }
+
+  .lang-btn:hover, .lang-btn.active {
+    border-color: var(--green);
+    color: var(--green);
+    background: rgba(0,255,65,0.05);
+  }
+
+  /* Content sections */
+  .policy-content { display: none; }
+  .policy-content.active { display: block; }
+
+  h2 {
+    font-size: 13px;
+    font-family: 'Share Tech Mono', monospace;
+    color: var(--green);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+
+  h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    margin: 32px 0 12px;
+    padding-left: 12px;
+    border-left: 2px solid var(--red);
+  }
+
+  h3:first-of-type { margin-top: 0; }
+
+  p { margin-bottom: 14px; font-size: 15px; color: var(--text); }
+
+  ul {
+    margin: 12px 0 16px 20px;
+    font-size: 15px;
+  }
+
+  ul li { margin-bottom: 8px; color: var(--text); }
+
+  .highlight {
+    background: rgba(0,255,65,0.04);
+    border: 1px solid var(--green-dim);
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-size: 14px;
+  }
+
+  .highlight strong { color: var(--green); font-weight: 600; }
+
+  footer {
+    margin-top: 60px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    font-family: 'Share Tech Mono', monospace;
+    font-size: 12px;
+    color: var(--text-dim);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  a { color: var(--green); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  strong { color: #e0f0e0; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrapper">
+
+  <header>
+    <div class="logo">S</div>
+    <div>
+      <h1>SENTINEL <span>//</span> Privacy Policy</h1>
+      <p>Bernardo Bruno Serra &nbsp;·&nbsp; Last updated: 2026-03-21</p>
+    </div>
+  </header>
+
+  <div class="lang-bar">
+    <button class="lang-btn active" onclick="setLang('it')">IT</button>
+    <button class="lang-btn" onclick="setLang('en')">EN</button>
+    <button class="lang-btn" onclick="setLang('es')">ES</button>
+    <button class="lang-btn" onclick="setLang('fr')">FR</button>
+    <button class="lang-btn" onclick="setLang('de')">DE</button>
+    <button class="lang-btn" onclick="setLang('pt')">PT</button>
+    <button class="lang-btn" onclick="setLang('ru')">RU</button>
+    <button class="lang-btn" onclick="setLang('zh')">ZH</button>
+    <button class="lang-btn" onclick="setLang('ja')">JA</button>
+    <button class="lang-btn" onclick="setLang('ar')">AR</button>
+    <button class="lang-btn" onclick="setLang('ko')">KO</button>
+    <button class="lang-btn" onclick="setLang('hi')">HI</button>
+  </div>
+
+  <!-- ITALIANO -->
+  <div class="policy-content active" id="lang-it">
+    <h2>// Informativa sulla Privacy</h2>
+
+    <h3>1. Titolare del trattamento</h3>
+    <p>Bernardo Bruno Serra, sviluppatore indipendente. Per qualsiasi domanda: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. Cos'è Sentinel</h3>
+    <p>Sentinel è un'applicazione Android che monitora le notifiche di altre app installate sul dispositivo dell'utente e genera allarmi sonori o azioni configurabili quando vengono rilevate parole chiave specifiche nelle notifiche.</p>
+
+    <h3>3. Dati raccolti</h3>
+    <div class="highlight"><strong>Sentinel non raccoglie, non trasmette e non condivide alcun dato personale con server esterni.</strong> Tutti i dati rimangono esclusivamente sul dispositivo dell'utente.</div>
+    <p>I dati gestiti localmente includono:</p>
+    <ul>
+      <li>Configurazione delle schede di monitoraggio (nomi, parole chiave, impostazioni)</li>
+      <li>Log degli eventi intercettati (memorizzati localmente, max 500 voci)</li>
+      <li>Preferenze dell'app (lingua, volume, soglie di protezione)</li>
+      <li>File audio selezionati dall'utente per gli allarmi</li>
+    </ul>
+
+    <h3>4. Accesso alle notifiche</h3>
+    <p>Sentinel utilizza il servizio <strong>NotificationListenerService</strong> di Android per leggere le notifiche delle app configurate dall'utente. Questo accesso è:</p>
+    <ul>
+      <li>Concesso esplicitamente dall'utente tramite le impostazioni di Android</li>
+      <li>Utilizzato esclusivamente per rilevare parole chiave configurate dall'utente</li>
+      <li>Non utilizzato per raccogliere, archiviare o trasmettere il contenuto delle notifiche a terzi</li>
+    </ul>
+
+    <h3>5. Permessi richiesti</h3>
+    <ul>
+      <li><strong>BIND_NOTIFICATION_LISTENER_SERVICE</strong> — Lettura notifiche per il monitoraggio</li>
+      <li><strong>SYSTEM_ALERT_WINDOW</strong> — Visualizzazione overlay allarme sopra altre app</li>
+      <li><strong>FOREGROUND_SERVICE</strong> — Servizio allarme in primo piano</li>
+      <li><strong>INTERNET</strong> — Invio comandi HTTP a dispositivi smart (opzionale, configurato dall'utente)</li>
+      <li><strong>RECEIVE_BOOT_COMPLETED</strong> — Riavvio del servizio dopo il riavvio del dispositivo</li>
+      <li><strong>VIBRATE</strong> — Vibrazione durante gli allarmi</li>
+      <li><strong>RECORD_AUDIO</strong> — Selezione file audio (nessuna registrazione automatica)</li>
+    </ul>
+
+    <h3>6. Dispositivi smart e comandi HTTP</h3>
+    <p>Se l'utente configura URL per il controllo di dispositivi smart, Sentinel invierà richieste HTTP esclusivamente agli indirizzi configurati dall'utente stesso. Nessun dato viene inviato a server di Sentinel.</p>
+
+    <h3>7. Acquisti in-app</h3>
+    <p>Gli acquisti premium sono gestiti tramite Google Play Billing. Sentinel non gestisce direttamente dati di pagamento. Si applicano le <a href="https://policies.google.com/privacy" target="_blank">norme sulla privacy di Google</a>.</p>
+
+    <h3>8. Minori</h3>
+    <p>Sentinel non è destinata a utenti di età inferiore ai 13 anni e non raccoglie consapevolmente dati di minori.</p>
+
+    <h3>9. Modifiche alla Privacy Policy</h3>
+    <p>Eventuali modifiche saranno pubblicate su questa pagina con aggiornamento della data. L'uso continuato dell'app costituisce accettazione delle modifiche.</p>
+
+    <h3>10. Contatti</h3>
+    <p>Per esercitare i diritti previsti dal GDPR o per qualsiasi domanda: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- ENGLISH -->
+  <div class="policy-content" id="lang-en">
+    <h2>// Privacy Policy</h2>
+
+    <h3>1. Data Controller</h3>
+    <p>Bernardo Bruno Serra, independent developer. Contact: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. What is Sentinel</h3>
+    <p>Sentinel is an Android application that monitors notifications from other apps installed on the user's device and triggers configurable sound alarms or actions when specific keywords are detected in notifications.</p>
+
+    <h3>3. Data Collected</h3>
+    <div class="highlight"><strong>Sentinel does not collect, transmit, or share any personal data with external servers.</strong> All data remains exclusively on the user's device.</div>
+    <p>Data managed locally includes:</p>
+    <ul>
+      <li>Monitoring card configuration (names, keywords, settings)</li>
+      <li>Log of intercepted events (stored locally, max 500 entries)</li>
+      <li>App preferences (language, volume, protection thresholds)</li>
+      <li>Audio files selected by the user for alarms</li>
+    </ul>
+
+    <h3>4. Notification Access</h3>
+    <p>Sentinel uses Android's <strong>NotificationListenerService</strong> to read notifications from apps configured by the user. This access is:</p>
+    <ul>
+      <li>Explicitly granted by the user through Android settings</li>
+      <li>Used solely to detect keywords configured by the user</li>
+      <li>Not used to collect, store, or transmit notification content to third parties</li>
+    </ul>
+
+    <h3>5. Required Permissions</h3>
+    <ul>
+      <li><strong>BIND_NOTIFICATION_LISTENER_SERVICE</strong> — Read notifications for monitoring</li>
+      <li><strong>SYSTEM_ALERT_WINDOW</strong> — Display alarm overlay above other apps</li>
+      <li><strong>FOREGROUND_SERVICE</strong> — Foreground alarm service</li>
+      <li><strong>INTERNET</strong> — Send HTTP commands to smart devices (optional, user-configured)</li>
+      <li><strong>RECEIVE_BOOT_COMPLETED</strong> — Restart service after device reboot</li>
+      <li><strong>VIBRATE</strong> — Vibration during alarms</li>
+      <li><strong>RECORD_AUDIO</strong> — Audio file selection (no automatic recording)</li>
+    </ul>
+
+    <h3>6. Smart Devices and HTTP Commands</h3>
+    <p>If the user configures URLs for smart device control, Sentinel will send HTTP requests exclusively to the addresses configured by the user. No data is sent to Sentinel servers.</p>
+
+    <h3>7. In-App Purchases</h3>
+    <p>Premium purchases are handled through Google Play Billing. Sentinel does not directly handle payment data. <a href="https://policies.google.com/privacy" target="_blank">Google's privacy policy</a> applies.</p>
+
+    <h3>8. Children</h3>
+    <p>Sentinel is not intended for users under 13 years of age and does not knowingly collect data from minors.</p>
+
+    <h3>9. Changes to Privacy Policy</h3>
+    <p>Any changes will be posted on this page with an updated date. Continued use of the app constitutes acceptance of the changes.</p>
+
+    <h3>10. Contact</h3>
+    <p>To exercise GDPR rights or for any questions: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- ESPAÑOL -->
+  <div class="policy-content" id="lang-es">
+    <h2>// Política de Privacidad</h2>
+
+    <h3>1. Responsable del tratamiento</h3>
+    <p>Bernardo Bruno Serra, desarrollador independiente. Contacto: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. Qué es Sentinel</h3>
+    <p>Sentinel es una aplicación Android que monitorea las notificaciones de otras aplicaciones instaladas en el dispositivo del usuario y activa alarmas sonoras o acciones configurables cuando se detectan palabras clave específicas.</p>
+
+    <h3>3. Datos recopilados</h3>
+    <div class="highlight"><strong>Sentinel no recopila, transmite ni comparte ningún dato personal con servidores externos.</strong> Todos los datos permanecen exclusivamente en el dispositivo del usuario.</div>
+
+    <h3>4. Acceso a notificaciones</h3>
+    <p>Sentinel utiliza el servicio <strong>NotificationListenerService</strong> de Android para leer notificaciones de las aplicaciones configuradas. Este acceso es concedido explícitamente por el usuario y se utiliza únicamente para detectar palabras clave.</p>
+
+    <h3>5. Contacto</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- FRANÇAIS -->
+  <div class="policy-content" id="lang-fr">
+    <h2>// Politique de Confidentialité</h2>
+
+    <h3>1. Responsable du traitement</h3>
+    <p>Bernardo Bruno Serra, développeur indépendant. Contact : <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. Qu'est-ce que Sentinel</h3>
+    <p>Sentinel est une application Android qui surveille les notifications d'autres applications installées sur l'appareil de l'utilisateur et déclenche des alarmes sonores ou des actions configurables lorsque des mots-clés spécifiques sont détectés.</p>
+
+    <h3>3. Données collectées</h3>
+    <div class="highlight"><strong>Sentinel ne collecte, ne transmet et ne partage aucune donnée personnelle avec des serveurs externes.</strong> Toutes les données restent exclusivement sur l'appareil de l'utilisateur.</div>
+
+    <h3>4. Accès aux notifications</h3>
+    <p>Sentinel utilise le service <strong>NotificationListenerService</strong> d'Android pour lire les notifications des applications configurées. Cet accès est accordé explicitement par l'utilisateur et utilisé uniquement pour détecter des mots-clés.</p>
+
+    <h3>5. Contact</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- DEUTSCH -->
+  <div class="policy-content" id="lang-de">
+    <h2>// Datenschutzerklärung</h2>
+
+    <h3>1. Verantwortlicher</h3>
+    <p>Bernardo Bruno Serra, unabhängiger Entwickler. Kontakt: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. Was ist Sentinel</h3>
+    <p>Sentinel ist eine Android-App, die Benachrichtigungen anderer Apps auf dem Gerät des Nutzers überwacht und konfigurierbare Alarme auslöst, wenn bestimmte Schlüsselwörter erkannt werden.</p>
+
+    <h3>3. Erhobene Daten</h3>
+    <div class="highlight"><strong>Sentinel erhebt, überträgt und teilt keine personenbezogenen Daten mit externen Servern.</strong> Alle Daten verbleiben ausschließlich auf dem Gerät des Nutzers.</div>
+
+    <h3>4. Zugriff auf Benachrichtigungen</h3>
+    <p>Sentinel verwendet den <strong>NotificationListenerService</strong> von Android, um Benachrichtigungen der konfigurierten Apps zu lesen. Dieser Zugriff wird vom Nutzer explizit erteilt und dient ausschließlich der Erkennung von Schlüsselwörtern.</p>
+
+    <h3>5. Kontakt</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- PORTUGUÊS -->
+  <div class="policy-content" id="lang-pt">
+    <h2>// Política de Privacidade</h2>
+
+    <h3>1. Responsável pelo tratamento</h3>
+    <p>Bernardo Bruno Serra, desenvolvedor independente. Contato: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. O que é o Sentinel</h3>
+    <p>Sentinel é um aplicativo Android que monitora notificações de outros aplicativos instalados no dispositivo do usuário e aciona alarmes sonoros ou ações configuráveis quando palavras-chave específicas são detectadas.</p>
+
+    <h3>3. Dados coletados</h3>
+    <div class="highlight"><strong>O Sentinel não coleta, transmite nem compartilha nenhum dado pessoal com servidores externos.</strong> Todos os dados permanecem exclusivamente no dispositivo do usuário.</div>
+
+    <h3>4. Acesso a notificações</h3>
+    <p>O Sentinel usa o serviço <strong>NotificationListenerService</strong> do Android para ler notificações dos aplicativos configurados. Este acesso é concedido explicitamente pelo usuário e usado apenas para detectar palavras-chave.</p>
+
+    <h3>5. Contato</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- РУССКИЙ -->
+  <div class="policy-content" id="lang-ru">
+    <h2>// Политика конфиденциальности</h2>
+
+    <h3>1. Ответственный за обработку данных</h3>
+    <p>Бернардо Бруно Серра, независимый разработчик. Контакт: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. Что такое Sentinel</h3>
+    <p>Sentinel — приложение для Android, которое отслеживает уведомления других приложений на устройстве пользователя и запускает настраиваемые звуковые сигналы при обнаружении заданных ключевых слов.</p>
+
+    <h3>3. Собираемые данные</h3>
+    <div class="highlight"><strong>Sentinel не собирает, не передаёт и не передаёт личные данные внешним серверам.</strong> Все данные хранятся исключительно на устройстве пользователя.</div>
+
+    <h3>4. Доступ к уведомлениям</h3>
+    <p>Sentinel использует <strong>NotificationListenerService</strong> Android для чтения уведомлений настроенных приложений. Доступ предоставляется явно пользователем и используется только для обнаружения ключевых слов.</p>
+
+    <h3>5. Контакт</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- 中文 -->
+  <div class="policy-content" id="lang-zh">
+    <h2>// 隐私政策</h2>
+
+    <h3>1. 数据控制者</h3>
+    <p>Bernardo Bruno Serra，独立开发者。联系方式：<a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. 什么是 Sentinel</h3>
+    <p>Sentinel 是一款 Android 应用程序，用于监控用户设备上其他应用程序的通知，并在检测到特定关键词时触发可配置的声音警报或操作。</p>
+
+    <h3>3. 收集的数据</h3>
+    <div class="highlight"><strong>Sentinel 不向外部服务器收集、传输或共享任何个人数据。</strong>所有数据仅保留在用户设备上。</div>
+
+    <h3>4. 通知访问</h3>
+    <p>Sentinel 使用 Android 的 <strong>NotificationListenerService</strong> 读取用户配置的应用程序通知。此访问由用户明确授权，仅用于检测关键词。</p>
+
+    <h3>5. 联系方式</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- 日本語 -->
+  <div class="policy-content" id="lang-ja">
+    <h2>// プライバシーポリシー</h2>
+
+    <h3>1. データ管理者</h3>
+    <p>Bernardo Bruno Serra、独立開発者。連絡先：<a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. Sentinelとは</h3>
+    <p>Sentinelは、ユーザーのデバイスにインストールされた他のアプリの通知を監視し、特定のキーワードが検出されたときに設定可能なサウンドアラームやアクションをトリガーするAndroidアプリです。</p>
+
+    <h3>3. 収集するデータ</h3>
+    <div class="highlight"><strong>Sentinelは外部サーバーに個人データを収集、送信、共有しません。</strong>すべてのデータはユーザーのデバイスにのみ保存されます。</div>
+
+    <h3>4. 通知へのアクセス</h3>
+    <p>SentinelはAndroidの<strong>NotificationListenerService</strong>を使用して、ユーザーが設定したアプリの通知を読み取ります。このアクセスはユーザーが明示的に許可し、キーワードの検出のみに使用されます。</p>
+
+    <h3>5. 連絡先</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- العربية -->
+  <div class="policy-content" id="lang-ar" dir="rtl" style="text-align:right">
+    <h2>// سياسة الخصوصية</h2>
+
+    <h3>1. المسؤول عن معالجة البيانات</h3>
+    <p>Bernardo Bruno Serra، مطور مستقل. للتواصل: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. ما هو Sentinel</h3>
+    <p>Sentinel تطبيق Android يراقب إشعارات التطبيقات الأخرى المثبتة على جهاز المستخدم ويشغّل تنبيهات صوتية أو إجراءات قابلة للتهيئة عند اكتشاف كلمات مفتاحية محددة.</p>
+
+    <h3>3. البيانات المُجمَّعة</h3>
+    <div class="highlight"><strong>لا يجمع Sentinel أي بيانات شخصية أو ينقلها أو يشاركها مع خوادم خارجية.</strong> تبقى جميع البيانات حصرياً على جهاز المستخدم.</div>
+
+    <h3>4. الوصول إلى الإشعارات</h3>
+    <p>يستخدم Sentinel خدمة <strong>NotificationListenerService</strong> في Android لقراءة إشعارات التطبيقات التي يُهيئها المستخدم. يُمنح هذا الوصول صراحةً من قِبل المستخدم ويُستخدم فقط للكشف عن الكلمات المفتاحية.</p>
+
+    <h3>5. التواصل</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- 한국어 -->
+  <div class="policy-content" id="lang-ko">
+    <h2>// 개인정보 처리방침</h2>
+
+    <h3>1. 데이터 처리자</h3>
+    <p>Bernardo Bruno Serra, 독립 개발자. 연락처: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. Sentinel이란</h3>
+    <p>Sentinel은 사용자 기기에 설치된 다른 앱의 알림을 모니터링하고 특정 키워드가 감지되면 구성 가능한 소리 알람이나 작업을 트리거하는 Android 앱입니다.</p>
+
+    <h3>3. 수집 데이터</h3>
+    <div class="highlight"><strong>Sentinel은 외부 서버에 개인 데이터를 수집, 전송 또는 공유하지 않습니다.</strong> 모든 데이터는 사용자 기기에만 저장됩니다.</div>
+
+    <h3>4. 알림 접근</h3>
+    <p>Sentinel은 Android의 <strong>NotificationListenerService</strong>를 사용하여 사용자가 구성한 앱의 알림을 읽습니다. 이 접근은 사용자가 명시적으로 부여하며 키워드 감지에만 사용됩니다.</p>
+
+    <h3>5. 연락처</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <!-- हिंदी -->
+  <div class="policy-content" id="lang-hi">
+    <h2>// गोपनीयता नीति</h2>
+
+    <h3>1. डेटा नियंत्रक</h3>
+    <p>Bernardo Bruno Serra, स्वतंत्र डेवलपर। संपर्क: <a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+
+    <h3>2. Sentinel क्या है</h3>
+    <p>Sentinel एक Android ऐप है जो उपयोगकर्ता के डिवाइस पर स्थापित अन्य ऐप्स की सूचनाओं की निगरानी करता है और विशिष्ट कीवर्ड का पता चलने पर कॉन्फ़िगर करने योग्य ध्वनि अलार्म या क्रियाएं ट्रिगर करता है।</p>
+
+    <h3>3. एकत्रित डेटा</h3>
+    <div class="highlight"><strong>Sentinel बाहरी सर्वर पर कोई व्यक्तिगत डेटा एकत्र, प्रसारित या साझा नहीं करता।</strong> सभी डेटा केवल उपयोगकर्ता के डिवाइस पर रहता है।</div>
+
+    <h3>4. सूचनाओं तक पहुंच</h3>
+    <p>Sentinel उपयोगकर्ता द्वारा कॉन्फ़िगर किए गए ऐप्स की सूचनाएं पढ़ने के लिए Android के <strong>NotificationListenerService</strong> का उपयोग करता है। यह पहुंच उपयोगकर्ता द्वारा स्पष्ट रूप से दी जाती है और केवल कीवर्ड पहचान के लिए उपयोग की जाती है।</p>
+
+    <h3>5. संपर्क</h3>
+    <p><a href="mailto:beserra@tiscali.it">beserra@tiscali.it</a></p>
+  </div>
+
+  <footer>
+    <span>© 2026 Bernardo Bruno Serra</span>
+    <span>Sentinel Android App</span>
+    <span>v1.0 · 2026-03-21</span>
+  </footer>
+
+</div>
+
+<script>
+function setLang(lang) {
+  document.querySelectorAll('.policy-content').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+  document.getElementById('lang-' + lang).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
